@@ -1,0 +1,38 @@
+{
+  "analysis": "Exploratory seven-seed stability of the adopted full-thread BERTopic document embeddings",
+  "n_threads": 1361,
+  "seeds": [
+    7,
+    21,
+    42,
+    73,
+    101,
+    123,
+    2026
+  ],
+  "n_unique_pairwise_comparisons": 21,
+  "topic_counts_per_seed": [
+    10,
+    12,
+    8,
+    10,
+    6,
+    9,
+    7
+  ],
+  "topic_count_min": 6,
+  "topic_count_median": 9,
+  "topic_count_max": 12,
+  "outlier_count_min": 138,
+  "outlier_count_median": 223,
+  "outlier_count_max": 326,
+  "median_pairwise_adjusted_rand_index": 0.589654763,
+  "median_pairwise_adjusted_mutual_information": 0.744650541,
+  "min_pairwise_adjusted_rand_index": 0.39979004,
+  "max_pairwise_adjusted_rand_index": 0.762881311,
+  "min_pairwise_adjusted_mutual_information": 0.673055815,
+  "max_pairwise_adjusted_mutual_information": 0.844447654,
+  "outlier_topic_minus_one_included_as_separate_category": true,
+  "seed42_partition_identical_to_adopted_eight_topic_assignments_after_label_permutation": true,
+  "note": "These metrics quantify clustering agreement across UMAP seeds, not topic validity or accuracy."
+}

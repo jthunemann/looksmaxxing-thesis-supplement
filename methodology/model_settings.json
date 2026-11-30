@@ -1,0 +1,30 @@
+{
+  "embedding_model": "all-MiniLM-L12-v2",
+  "document_embedding_method": "Token-count weighted mean of L2-normalized 112-content-token chunk embeddings; thread vector L2-normalized",
+  "vector_dimensions": 384,
+  "seed_values": [
+    7,
+    21,
+    42,
+    73,
+    101,
+    123,
+    2026
+  ],
+  "umap": {
+    "n_neighbors": 15,
+    "n_components": 5,
+    "min_dist": 0.0,
+    "metric": "cosine"
+  },
+  "hdbscan": {
+    "min_cluster_size": 35,
+    "min_samples": 2,
+    "metric": "euclidean",
+    "cluster_selection_method": "eom",
+    "prediction_data": true
+  },
+  "stability_implementation_description": "UMAP.fit(vectors) followed by UMAP.transform(vectors), then HDBSCAN.fit_predict",
+  "stability_includes_outliers_as_category": true,
+  "notes": "This settings file omits local/private paths and source material; see the thesis for detailed methods."
+}

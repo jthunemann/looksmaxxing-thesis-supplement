@@ -1,0 +1,9 @@
+Topic,Topic label,Threads (n),% of assigned,Representative terms (c-TF-IDF),Keywords available
+0,"Pharmacological, topical, and appearance interventions",284,26.4,"ed, accutane, gh, ghkcu, tretinoin, dose, tren, roids",True
+1,"Attractiveness ratings, identity, and social hierarchies",215,20.0,"asian, ltn, data, race, cutecel, ogre, woman, rates",True
+2,Craniofacial structure and dental/facial modification,159,14.8,"lip, medium, class, bite, lips, mandible, midface, philtrum",True
+3,"Dieting, calorie restriction, and nutrition",122,11.3,"calories, calorie, milk, curls, food, energy, eating, deficit",True
+4,Hairstyling and grooming,105,9.8,"forehead, haircut, texture, facial hair, textured, face shape, crop, grow hair",True
+5,Eyes and eye-area enhancement,100,9.3,"eye area, eyelid, contacts, color, lashes, orbital, uee, colored",True
+6,Facial ratios and quantitative attractiveness assessment,52,4.8,"ratios, formula, score, angularity, rating, esr, dimo, curve",True
+7,Bonesmashing and proposed biological mechanisms,39,3.6,"cells, bonesmashing, matrix, mechanical, androgen, receptors, pathway, calcium",True

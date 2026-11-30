@@ -1,0 +1,65 @@
+topic,rank,representative_term,glossary_entry,curation_note
+0,1,ed,yes,"Competing meanings: every day, erectile dysfunction and potentially others; validate with local anonymised context."
+0,2,accutane,yes,Explained in the short glossary.
+0,3,gh,yes,Explained in the short glossary.
+0,4,ghkcu,yes,Explained in the short glossary.
+0,5,tretinoin,yes,Explained in the short glossary.
+0,6,dose,no,Ordinary/descriptive term; omitted from short glossary.
+0,7,tren,yes,Explained in the short glossary.
+0,8,roids,yes,Explained in the short glossary.
+1,1,asian,no,Ordinary/descriptive term; omitted from short glossary.
+1,2,ltn,yes,Explained in the short glossary.
+1,3,data,no,The table alone does not determine the kind of data discussed.
+1,4,race,no,Ordinary/descriptive term; omitted from short glossary.
+1,5,cutecel,yes,Explained in the short glossary.
+1,6,ogre,yes,Explained in the short glossary.
+1,7,woman,no,Ordinary/descriptive term; omitted from short glossary.
+1,8,rates,no,"Likely evaluation-related language, but function within an actual sentence is unverified."
+2,1,lip,no,Ordinary/descriptive term; omitted from short glossary.
+2,2,medium,no,Ordinary word; exact sense cannot be inferred from this topic label.
+2,3,class,no,Could refer to occlusion classes or a general classification; validate before defining.
+2,4,bite,yes,Explained in the short glossary.
+2,5,lips,no,Ordinary/descriptive term; omitted from short glossary.
+2,6,mandible,yes,Explained in the short glossary.
+2,7,midface,yes,Explained in the short glossary.
+2,8,philtrum,yes,Explained in the short glossary.
+3,1,calories,no,Ordinary/descriptive term; omitted from short glossary.
+3,2,calorie,no,Ordinary/descriptive term; omitted from short glossary.
+3,3,milk,no,Ordinary/descriptive term; omitted from short glossary.
+3,4,curls,no,May refer to an exercise or other activity; meaning cannot be inferred from topic title alone.
+3,5,food,no,Ordinary/descriptive term; omitted from short glossary.
+3,6,energy,no,Ordinary/descriptive term; omitted from short glossary.
+3,7,eating,no,Ordinary/descriptive term; omitted from short glossary.
+3,8,deficit,yes,Explained in the short glossary.
+4,1,forehead,no,Ordinary/descriptive term; omitted from short glossary.
+4,2,haircut,no,Ordinary/descriptive term; omitted from short glossary.
+4,3,texture,yes,Explained in the short glossary.
+4,4,facial hair,no,Ordinary/descriptive term; omitted from short glossary.
+4,5,textured,no,Ordinary/descriptive term; omitted from short glossary.
+4,6,face shape,no,Ordinary/descriptive term; omitted from short glossary.
+4,7,crop,yes,Explained in the short glossary.
+4,8,grow hair,no,Ordinary/descriptive term; omitted from short glossary.
+5,1,eye area,no,Ordinary/descriptive term; omitted from short glossary.
+5,2,eyelid,no,Ordinary/descriptive term; omitted from short glossary.
+5,3,contacts,yes,Explained in the short glossary.
+5,4,color,no,Ordinary/descriptive term; omitted from short glossary.
+5,5,lashes,no,Ordinary/descriptive term; omitted from short glossary.
+5,6,orbital,yes,Explained in the short glossary.
+5,7,uee,yes,Explained in the short glossary.
+5,8,colored,no,Ordinary/descriptive term; omitted from short glossary.
+6,1,ratios,no,Ordinary/descriptive term; omitted from short glossary.
+6,2,formula,no,Ordinary/descriptive term; omitted from short glossary.
+6,3,score,no,Ordinary/descriptive term; omitted from short glossary.
+6,4,angularity,yes,Explained in the short glossary.
+6,5,rating,no,Ordinary/descriptive term; omitted from short glossary.
+6,6,esr,yes,Explained in the short glossary.
+6,7,dimo,yes,Explained in the short glossary.
+6,8,curve,no,May denote plotted formulas or shape; context required.
+7,1,cells,no,Ordinary/descriptive term; omitted from short glossary.
+7,2,bonesmashing,yes,Explained in the short glossary.
+7,3,matrix,no,"May refer to biological extracellular matrix, but no verified context is available."
+7,4,mechanical,no,Ordinary/descriptive term; omitted from short glossary.
+7,5,androgen,yes,Explained in the short glossary.
+7,6,receptors,no,Ordinary/descriptive term; omitted from short glossary.
+7,7,pathway,no,Ordinary/descriptive term; omitted from short glossary.
+7,8,calcium,no,Ordinary/descriptive term; omitted from short glossary.

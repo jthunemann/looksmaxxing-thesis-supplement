@@ -1,0 +1,9 @@
+new_topic,topic_label,top_emotion_1,top_emotion_1_mean,top_emotion_2,top_emotion_2_mean
+0,"Pharmacological, topical, and appearance interventions",anger,0.4835867471320712,disgust,0.4774865710674982
+1,"Attractiveness ratings, identity, and social hierarchies",anger,0.6511505319975143,disgust,0.596583622312823
+2,Craniofacial structure and dental/facial modification,anticipation,0.4272846587400579,disgust,0.3318237163325619
+3,"Dieting, calorie restriction, and nutrition",optimism,0.4323578518509987,joy,0.3628096604742659
+4,Hairstyling and grooming,optimism,0.5216700306960514,joy,0.4115241760476714
+5,Eyes and eye-area enhancement,disgust,0.37545715971384197,anger,0.359038120387122
+6,Facial ratios and quantitative attractiveness assessment,anger,0.6264014010174344,disgust,0.5802050683145913
+7,Bonesmashing and proposed biological mechanisms,disgust,0.4210878021250933,anger,0.4110950506650485
