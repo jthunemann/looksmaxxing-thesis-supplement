@@ -1,0 +1,18 @@
+{
+  "n_assigned": 1076,
+  "n_excluded_outliers": 285,
+  "table_rows": 8,
+  "table_columns": 3,
+  "chi_square": 61.18584704336405,
+  "df": 14,
+  "asymptotic_p": 7.260235634069286e-08,
+  "cramers_v": 0.1686181634858039,
+  "min_expected_frequency": 4.2407063197026025,
+  "cells_expected_below_5": 1,
+  "cells_expected_below_1": 0,
+  "cells_total": 24,
+  "cells_below_5_percent": 4.2,
+  "permutation_seed": 20261114,
+  "permutations": 20000,
+  "permutation_p_add_one": 4.999750012499375e-05
+}
