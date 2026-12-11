@@ -1,0 +1,9 @@
+# Local synthetic tests / saved-result audits; no model downloads.
+numpy
+pandas
+scipy
+scikit-learn
+pytest
+requests
+beautifulsoup4
+lxml
