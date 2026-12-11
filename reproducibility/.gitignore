@@ -1,0 +1,24 @@
+# Apply only to this reproducibility subtree if placed under /reproducibility
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.ipynb
+*.csv
+*.jsonl
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.html
+*.log
+.env
+.env.*
+.data/
+data/
+logs/
+private_*/
+*PRIVATE*.json
+*private*.json
+# Tracked synthetic HTML fixtures are added explicitly when committing.
+!tests/fixtures/*.html
