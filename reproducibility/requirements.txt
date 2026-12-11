@@ -1,0 +1,8 @@
+# Review/testing environment, NOT a reconstruction of historical 2026 versions.
+pandas>=2.0,<3
+numpy>=1.26,<3
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+lxml>=5,<7
+langdetect==1.0.9
+pytest>=8,<10
