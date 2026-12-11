@@ -18,6 +18,9 @@ __pycache__/
 data/
 logs/
 private_*/
+# Explicitly permit the four code-only read-only verification scripts.
+# Data file extensions above remain ignored, and manual privacy review is mandatory.
+!private_checks/
 *PRIVATE*.json
 *private*.json
 # Tracked synthetic HTML fixtures are added explicitly when committing.

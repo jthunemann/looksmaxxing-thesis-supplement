@@ -19,3 +19,13 @@
 
 **Privacy default:** If unsure whether a file contains user-generated
 content, a direct thread link, or individual data, exclude it pending review.
+
+## Final cross-pipeline review (uncompleted; check manually)
+- [ ] Verify `figure_pipeline/` draws the figure content corresponding to the final manuscript; inspect generated visual files before replacing manuscript figures.
+- [ ] Inspect each staged code file and fictional HTML fixture for personal data and actual scraped text/URLs. A passing static preflight is insufficient.
+- [ ] Distinguish all saved-results verification from new transformer inference or fresh model fits in the online supplement and thesis.
+- [ ] Resolve the documented collection/ethics chronology and excluded-record decision provenance using contemporaneous evidence, without backdating.
+- [ ] Confirm the private 21-file SHA-256 manifest exists **outside** the public Git repository; never publish raw entries without review.
+- [ ] Review overlapping files already on GitHub (preprocessing); make a PR showing the actual diff rather than overwriting whole repository.
+- [ ] Ensure generated local figure directories, artifacts, notebook data, local logs, and Python caches are excluded.
+- [ ] Decide whether research code requires any additional provenance footnote concerning unverified human annotation or historical RoBERTa chunk predictions.

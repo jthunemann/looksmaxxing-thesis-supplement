@@ -1,0 +1,6 @@
+# OPTIONAL: only for new model computation, not for auditing saved evidence.
+# Historical versions documented in docs/PROVENANCE_AND_LIMITS.md.
+sentence-transformers
+bertopic
+umap-learn
+hdbscan

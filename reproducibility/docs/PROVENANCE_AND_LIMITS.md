@@ -63,9 +63,15 @@ Final saved input SHA-256:
 - Manual interpretation of topic samples needs separately labelled review
   records if retrospectively reconstructed or newly repeated.
 
-## Future recovery scope
+## Consolidated local modules (December 2026)
 
-Topic modelling, RoBERTa sentiment/emotion inference, seven-seed clustering
-stability, statistical comparisons, and paper figure generation remain separate
-modules to be recovered and verified. Do not describe this stage as full
-computational reproduction of every thesis result.
+The final local candidate also includes `bertopic_pipeline/`, `roberta_pipeline/`,
+`phase3_results_pipeline/`, and `figure_pipeline/`. These are *reconstructed*
+modules and saved-output audits; they are not evidence of fresh transformer
+inference, BERTopic retraining or historical online retrieval. The saved
+figure-generating code was separately run by the researcher and produced four
+pixel-identical PNGs in their environment. The original source may still
+require independent visual review and manuscript cross-checking.
+
+See `FINAL_LOCAL_REVIEW_STATUS.md` for the integrated evidence table and
+remaining unverified components.
